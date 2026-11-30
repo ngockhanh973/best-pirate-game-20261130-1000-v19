@@ -162,5 +162,8 @@ Pre-submit-check must PASS with ONLY this builder session.
 - [x] Capture 4 shots 1280×800 + live-key probe; measure.py all PASS
 - [x] check_ui.mjs 375px + 1280px; show-me marks at 300px
 - [x] Spec-compliance checklist vs brief, line by line
-- [ ] Pre-submit-check --session <this builder jsonl> --kit <kit dir>
-- [ ] Commit + push; final report (no submit, no GLM judging)
+- [x] Pre-submit-check --session <this builder jsonl> --kit <kit dir>
+  → ALL PASS 30/11 ~23:30 (authored 89.6%, unwritten 10.4%,
+  entrypoint main.ts 72 authored lines, revised ✓)
+- [x] Commit + push; final report (no submit, no GLM judging)
+  → commit d33e351, 22 files, pushed to origin/master.
